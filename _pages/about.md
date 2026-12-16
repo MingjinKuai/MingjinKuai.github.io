@@ -21,9 +21,9 @@ redirect_from:
 Welcome to my personal website. I am currently a Ph.D. student at Nanjing University, where I am fortunate to be advised by [Prof. Wei Ji](https://is.nju.edu.cn/jw/main.htm). I earned my M.Eng degree from Central South University in Changsha, China, in 2025, under the guidance of [Prof. Jun Long](https://faculty.csu.edu.cn/longjun/zh_CN/index.htm) and [Prof. Zhan Yang](https://faculty.csu.edu.cn/yangzhan/zh_CN/). I currently serve as a reviewer for IJCV, IEEE TIP, TMLR, AAAI, IEEE TCSVT, ACM TOMM, and Visual Intelligence.
 
 My research interests include but are not limited to:
-- Multi-modal Understanding and Generation;
-- Multi-modal Retrieval and Recommendation;
-- Multi-modal Pretrained Models and Agent;
+- Multi-modal Understanding;
+- Multi-modal Retrieval;
+- Multi-modal Agent;
 
 # 🔥 News
 - *2026.10*: &nbsp;🎉 A paper has been accepted by TIP (first author). 
@@ -32,10 +32,11 @@ My research interests include but are not limited to:
 - *2026.01*: &nbsp;🎉 Invited to serve as a reviewer for IJCV, IEEE TIP, IEEE TCSVT, ACM TOMM, and Visual Intelligence.
 
 # 📝 Selected Publications 
+- [GIRL-DETR: Gradient-Isolated Reinforcement Learning for Video Moment Retrieval](https://arxiv.org/abs/2606.00775), Shihang Zhang, **Mingjin Kuai**, Ye Wei, Zhen Zhang, Yiming Wu, Wei Ji, TMM 2026
 - [Contextual Hashing with Decoupled Localization for Efficient Video Corpus Moment Retrieval](https://pubmed.ncbi.nlm.nih.gov/42961805/), **Mingjin Kuai**, Jin Peng, Zheqi Lv, You Qin, Zhan Yang, Zhen Zhang, Wei Zhou, Wei Ji, TIP 2026
 - [Statistical Model-Driven Similarity Hashing for Unsupervised Multimedia Retrieval](https://europepmc.org/article/med/42726628), Binghong Chen, Yinan Li, **Mingjin Kuai**, Longzhi Sun, Zhan Yang, TIP 2026
-- [QHCM-Mamba: Query-Conditioned Hierarchical Causal Memory for Online Video Moment Retrieval], Haoran Li, **Mingjin Kuai**, Xiang Fang, Zhen Zhang, Wei Ji, ACM MM 2026 Demo and Video Track
-- [SemStream: Semantic Boundary-Aware Memory for Streaming Video Understanding], Zixuan Tan, **Mingjin Kuai**, Zheqi Lv, Hao Fei, Wei Ji, ACM MM 2026
+- [QHCM-Mamba: Query-Conditioned Hierarchical Causal Memory for Online Video Moment Retrieval](https://dl.acm.org/doi/abs/10.1145/3767308.3839026), Haoran Li, **Mingjin Kuai**, Xiang Fang, Zhen Zhang, Wei Ji, ACM MM 2026 Demo and Video Track
+- [SemStream: Semantic Boundary-Aware Memory for Streaming Video Understanding](https://dl.acm.org/doi/abs/10.1145/3767308.3835466), Zixuan Tan, **Mingjin Kuai**, Zheqi Lv, Hao Fei, Wei Ji, ACM MM 2026
 - [Generation-Augmented Video Corpus Moment Retrieval](https://dl.acm.org/doi/10.1145/3805712.3809742), **Mingjin Kuai**, Qianyin Xiao, Juncheng Li, Jin Peng, Lizi Liao, Wei Ji, SIGIR 2026
 - [Dynamic graph-enhanced event refinement for temporal sentence grounding of micro-moments](https://ieeexplore.ieee.org/abstract/document/11533475/), **Mingjin Kuai**, You Qin, Xiang Fang, Yiming Wu, Wei Ji, Roger Zimmermann, TMM 2026
 - [Rethink: reveal the impact of semantic distribution transfer from the cross-modal hashing perspective](https://www.sciencedirect.com/science/article/abs/pii/S1566253526000023), Yinan Li, Zhi Liu, Jiajun Tang, Binghong Chen, **Mingjin Kuai**, Jun Long, Zhan Yang, Information Fusion 2026 
